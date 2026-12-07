@@ -1,0 +1,14 @@
+# Datos: se descargan del portal oficial al ejecutar el cuaderno
+datasets/
+*.zip
+
+# Modelo entrenado: se genera al ejecutar el cuaderno
+*.joblib
+
+# Entorno y temporales
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
